@@ -1,0 +1,3198 @@
+{
+ "actual_count": 60,
+ "people": [
+  {
+   "id": "1",
+   "number": 1,
+   "name": "Яна Фела",
+   "aliases": [
+    "Yana Phela",
+    "Яна"
+   ],
+   "traits": [
+    "goth",
+    "rivethead",
+    "cyber",
+    "murino",
+    "coffee",
+    "chronic-poster"
+   ],
+   "events": [
+    "jrock-party",
+    "fishfabrika-jan",
+    "nosferatu-feb"
+   ]
+  },
+  {
+   "id": "2",
+   "number": 2,
+   "name": "wüstenfüchse",
+   "aliases": [],
+   "traits": [
+    "dice-club",
+    "insomniac",
+    "ironic",
+    "chronic-poster",
+    "after-midnight",
+    "feminist",
+    "goth-confessions"
+   ],
+   "events": [
+    "jrock-party",
+    "goth-undead",
+    "valentines"
+   ]
+  },
+  {
+   "id": "3",
+   "number": 3,
+   "name": "эми",
+   "aliases": [],
+   "traits": [
+    "collector",
+    "chronic-poster",
+    "advice-giver"
+   ],
+   "events": [
+    "metal-gig",
+    "fishfabrika-jan",
+    "grim-machine-jun"
+   ]
+  },
+  {
+   "id": "4",
+   "number": 4,
+   "name": "Артем",
+   "aliases": [],
+   "traits": [
+    "goth",
+    "stage-player",
+    "vinyl",
+    "playlist-maker",
+    "festival-goer",
+    "chronic-poster"
+   ],
+   "events": [
+    "april-meet",
+    "nosferatu-feb",
+    "valentines"
+   ]
+  },
+  {
+   "id": "5",
+   "number": 5,
+   "name": "Латрия Максимова",
+   "aliases": [
+    "Латрия"
+   ],
+   "traits": [
+    "concertgoer",
+    "vinyl",
+    "smoker",
+    "blunt",
+    "confessor",
+    "voice-chat"
+   ],
+   "events": [
+    "metal-gig",
+    "march8",
+    "fishfabrika-jan"
+   ]
+  },
+  {
+   "id": "6",
+   "number": 6,
+   "name": "Эль Тимурио",
+   "aliases": [
+    "Тимур"
+   ],
+   "traits": [
+    "plant-lover",
+    "arguer",
+    "gothwave-attendee"
+   ],
+   "events": [
+    "april-meet",
+    "goth-undead",
+    "valentines"
+   ]
+  },
+  {
+   "id": "7",
+   "number": 7,
+   "name": "София 𓂀",
+   "aliases": [
+    "Sofia"
+   ],
+   "traits": [
+    "poet",
+    "sarcastic",
+    "voice-chat",
+    "pinner",
+    "feminist",
+    "gothwave-attendee"
+   ],
+   "events": [
+    "goth-undead",
+    "grim-machine-jun",
+    "halloween"
+   ]
+  },
+  {
+   "id": "8",
+   "number": 8,
+   "name": "Фриссон",
+   "aliases": [],
+   "traits": [
+    "smoker",
+    "plant-lover",
+    "advice-giver",
+    "pinner",
+    "picnic"
+   ],
+   "events": [
+    "april-meet",
+    "nosferatu-feb",
+    "goth-undead"
+   ]
+  },
+  {
+   "id": "9",
+   "number": 9,
+   "name": "Моргана",
+   "aliases": [],
+   "traits": [
+    "vinyl",
+    "photographer",
+    "poet",
+    "collector",
+    "flirt",
+    "proud"
+   ],
+   "events": [
+    "smolensk-mar",
+    "new-year",
+    "grim-machine-jun"
+   ]
+  },
+  {
+   "id": "10",
+   "number": 10,
+   "name": "Декард",
+   "aliases": [],
+   "traits": [
+    "darkwave",
+    "collector",
+    "shy",
+    "memer",
+    "advice-giver",
+    "picnic"
+   ],
+   "events": [
+    "march8",
+    "grim-machine-jun",
+    "halloween"
+   ]
+  },
+  {
+   "id": "11",
+   "number": 11,
+   "name": "Елизавета",
+   "aliases": [
+    "Лиза"
+   ],
+   "traits": [
+    "jrock",
+    "artist",
+    "anime-fan",
+    "student",
+    "arguer",
+    "therapy-goer"
+   ],
+   "events": [
+    "fishfabrika-jan",
+    "goth-undead",
+    "new-year"
+   ]
+  },
+  {
+   "id": "12",
+   "number": 12,
+   "name": "Nihil Destruct",
+   "aliases": [],
+   "traits": [
+    "darkwave",
+    "cyber",
+    "postpunk",
+    "playlist-maker",
+    "working",
+    "edgy"
+   ],
+   "events": [
+    "forest-vibe-feb",
+    "cemetery-sep"
+   ]
+  },
+  {
+   "id": "13",
+   "number": 13,
+   "name": "Кристиан Темный",
+   "aliases": [
+    "Кристиан"
+   ],
+   "traits": [
+    "playlist-maker",
+    "coffee",
+    "proud",
+    "feminist",
+    "psychology-aware"
+   ],
+   "events": [
+    "march8",
+    "goth-undead",
+    "valentines"
+   ]
+  },
+  {
+   "id": "14",
+   "number": 14,
+   "name": "София",
+   "aliases": [],
+   "traits": [
+    "goth",
+    "metalhead",
+    "foodie",
+    "edgy",
+    "arguer",
+    "confessor"
+   ],
+   "events": [
+    "smolensk-mar",
+    "march8",
+    "nosferatu-feb"
+   ]
+  },
+  {
+   "id": "15",
+   "number": 15,
+   "name": "Степан Ст.",
+   "aliases": [
+    "Степан"
+   ],
+   "traits": [
+    "postpunk",
+    "stage-player",
+    "blunt",
+    "orthodox",
+    "therapy-goer",
+    "psychology-aware"
+   ],
+   "events": [
+    "berenika-mar",
+    "smolensk-mar",
+    "fishfabrika-jan"
+   ]
+  },
+  {
+   "id": "16",
+   "number": 16,
+   "name": "Казбунда",
+   "aliases": [],
+   "traits": [
+    "poet",
+    "smoker",
+    "insomniac",
+    "plant-lover",
+    "chaotic",
+    "after-midnight"
+   ],
+   "events": [
+    "fishfabrika-jan",
+    "new-year",
+    "forest-vibe-feb"
+   ]
+  },
+  {
+   "id": "17",
+   "number": 17,
+   "name": "Стас",
+   "aliases": [],
+   "traits": [
+    "goth",
+    "vamp",
+    "emo",
+    "jrock",
+    "photographer",
+    "dice-club"
+   ],
+   "events": [
+    "metal-gig",
+    "berenika-mar",
+    "new-year"
+   ]
+  },
+  {
+   "id": "18",
+   "number": 18,
+   "name": "Michael Noctis",
+   "aliases": [],
+   "traits": [
+    "goth",
+    "fashion",
+    "working",
+    "drinker",
+    "edgy",
+    "supportive",
+    "goth-confessions"
+   ],
+   "events": [
+    "new-year",
+    "grim-machine-jun",
+    "forest-vibe-feb"
+   ]
+  },
+  {
+   "id": "19",
+   "number": 19,
+   "name": "herka rock",
+   "aliases": [],
+   "traits": [
+    "photographer",
+    "shy",
+    "gothwave-attendee"
+   ],
+   "events": [
+    "grim-machine-jun",
+    "gothwave-jan",
+    "gothwave-may"
+   ]
+  },
+  {
+   "id": "20",
+   "number": 20,
+   "name": "нюся",
+   "aliases": [],
+   "traits": [
+    "anime-fan",
+    "insomniac",
+    "proud",
+    "after-midnight",
+    "memer",
+    "therapy-goer"
+   ],
+   "events": [
+    "smolensk-mar",
+    "halloween",
+    "forest-vibe-feb"
+   ]
+  },
+  {
+   "id": "21",
+   "number": 21,
+   "name": "Vlad Ventrue",
+   "aliases": [],
+   "traits": [
+    "goth",
+    "cyber",
+    "photographer",
+    "fashion",
+    "working",
+    "petersburg",
+    "sarcastic"
+   ],
+   "events": [
+    "fishfabrika-jan",
+    "nosferatu-feb",
+    "halloween"
+   ]
+  },
+  {
+   "id": "22",
+   "number": 22,
+   "name": "morphine",
+   "aliases": [],
+   "traits": [
+    "goth",
+    "punk",
+    "emo",
+    "makeup",
+    "anxious",
+    "shy"
+   ],
+   "events": [
+    "new-year",
+    "forest-vibe-feb",
+    "cemetery-sep"
+   ]
+  },
+  {
+   "id": "23",
+   "number": 23,
+   "name": "[гиперссылка]",
+   "aliases": [],
+   "traits": [
+    "pc-gamer",
+    "film-buff",
+    "cat-owner",
+    "kind",
+    "supportive",
+    "queer"
+   ],
+   "events": [
+    "valentines",
+    "halloween",
+    "forest-vibe-feb"
+   ]
+  },
+  {
+   "id": "24",
+   "number": 24,
+   "name": "Николай Тропин",
+   "aliases": [
+    "Николай"
+   ],
+   "traits": [
+    "festival-goer",
+    "moscow",
+    "cat-owner",
+    "flirt",
+    "arguer",
+    "admin"
+   ],
+   "events": [
+    "new-year",
+    "grim-machine-jun",
+    "halloween"
+   ]
+  },
+  {
+   "id": "25",
+   "number": 25,
+   "name": "Мауд",
+   "aliases": [],
+   "traits": [
+    "kind",
+    "memer",
+    "admin"
+   ],
+   "events": [
+    "valentines",
+    "cemetery-sep"
+   ]
+  },
+  {
+   "id": "26",
+   "number": 26,
+   "name": "gniję",
+   "aliases": [],
+   "traits": [
+    "goth",
+    "film-buff",
+    "smoker",
+    "kind",
+    "pinner"
+   ],
+   "events": [
+    "cemetery-sep"
+   ]
+  },
+  {
+   "id": "27",
+   "number": 27,
+   "name": "Лана",
+   "aliases": [],
+   "traits": [
+    "stage-player",
+    "foodie",
+    "melancholic",
+    "kind",
+    "edgy",
+    "admin"
+   ],
+   "events": [
+    "march8",
+    "gothwave-jan",
+    "gothwave-may"
+   ]
+  },
+  {
+   "id": "28",
+   "number": 28,
+   "name": "Аноним",
+   "aliases": [],
+   "traits": [
+    "goth",
+    "concertgoer",
+    "makeup",
+    "petersburg",
+    "moscow",
+    "political"
+   ],
+   "events": [
+    "smolensk-mar",
+    "valentines",
+    "gothwave-jan"
+   ]
+  },
+  {
+   "id": "29",
+   "number": 29,
+   "name": "Фрида",
+   "aliases": [],
+   "traits": [
+    "witch",
+    "coffee",
+    "ironic",
+    "voice-chat"
+   ],
+   "events": [
+    "march8",
+    "nosferatu-feb",
+    "gothwave-jan"
+   ]
+  },
+  {
+   "id": "30",
+   "number": 30,
+   "name": "Игорь Шаповалов",
+   "aliases": [
+    "Игорь"
+   ],
+   "traits": [
+    "darkwave",
+    "decks",
+    "club-regular",
+    "festival-goer",
+    "petersburg",
+    "romantic"
+   ],
+   "events": [
+    "march8",
+    "goth-undead",
+    "halloween"
+   ]
+  },
+  {
+   "id": "31",
+   "number": 31,
+   "name": "Милана",
+   "aliases": [],
+   "traits": [
+    "vamp",
+    "jrock",
+    "anime-fan",
+    "ironic",
+    "newcomer",
+    "orthodox"
+   ],
+   "events": []
+  },
+  {
+   "id": "32",
+   "number": 32,
+   "name": "☥",
+   "aliases": [],
+   "traits": [
+    "postpunk",
+    "shy",
+    "voice-chat",
+    "feminist",
+    "political",
+    "picnic"
+   ],
+   "events": [
+    "smolensk-mar",
+    "forest-vibe-feb",
+    "gothwave-oct"
+   ]
+  },
+  {
+   "id": "33",
+   "number": 33,
+   "name": "Fairy Caine",
+   "aliases": [],
+   "traits": [
+    "goth",
+    "occultist",
+    "artist",
+    "film-buff",
+    "bookworm",
+    "makeup"
+   ],
+   "events": [
+    "valentines",
+    "grim-machine-jun",
+    "halloween"
+   ]
+  },
+  {
+   "id": "34",
+   "number": 34,
+   "name": "Полина",
+   "aliases": [],
+   "traits": [
+    "goth",
+    "concertgoer",
+    "fashion",
+    "student",
+    "working",
+    "moscow"
+   ],
+   "events": [
+    "gothwave-jan",
+    "gothwave-may",
+    "gothwave-oct"
+   ]
+  },
+  {
+   "id": "35",
+   "number": 35,
+   "name": "Silly S꩜sige",
+   "aliases": [
+    "Silly"
+   ],
+   "traits": [
+    "jrock",
+    "anime-fan",
+    "collector",
+    "petersburg",
+    "foodie",
+    "political"
+   ],
+   "events": [
+    "march8",
+    "gothwave-oct",
+    "cemetery-sep"
+   ]
+  },
+  {
+   "id": "36",
+   "number": 36,
+   "name": "Crimson King",
+   "aliases": [],
+   "traits": [
+    "occultist",
+    "photographer",
+    "pc-gamer",
+    "tattoo",
+    "romantic",
+    "anxious"
+   ],
+   "events": [
+    "gothwave-jan",
+    "gothwave-may",
+    "gothwave-oct"
+   ]
+  },
+  {
+   "id": "37",
+   "number": 37,
+   "name": "unknown",
+   "aliases": [],
+   "traits": [
+    "goth",
+    "cemetery-walker",
+    "petersburg",
+    "kind",
+    "flirt",
+    "queer"
+   ],
+   "events": [
+    "gothwave-oct",
+    "cemetery-sep"
+   ]
+  },
+  {
+   "id": "38",
+   "number": 38,
+   "name": "Мага",
+   "aliases": [],
+   "traits": [
+    "goth",
+    "emo",
+    "cemetery-walker",
+    "concertgoer",
+    "festival-goer",
+    "picnic"
+   ],
+   "events": [
+    "forest-vibe-feb",
+    "cemetery-sep"
+   ]
+  },
+  {
+   "id": "39",
+   "number": 39,
+   "name": "Руслан",
+   "aliases": [],
+   "traits": [
+    "darkwave",
+    "witch",
+    "pc-gamer",
+    "film-buff",
+    "dice-club",
+    "trip-taker"
+   ],
+   "events": [
+    "cemetery-sep"
+   ]
+  },
+  {
+   "id": "40",
+   "number": 40,
+   "name": "Arty",
+   "aliases": [],
+   "traits": [
+    "decks",
+    "club-regular",
+    "photographer",
+    "pc-gamer",
+    "working",
+    "drinker"
+   ],
+   "events": [
+    "jrock-party",
+    "new-year",
+    "cemetery-sep"
+   ]
+  },
+  {
+   "id": "41",
+   "number": 41,
+   "name": "Ego",
+   "aliases": [],
+   "traits": [
+    "rivethead",
+    "decks",
+    "drinker",
+    "trip-taker",
+    "chaotic"
+   ],
+   "events": []
+  },
+  {
+   "id": "42",
+   "number": 42,
+   "name": "Hallijah",
+   "aliases": [],
+   "traits": [
+    "decks",
+    "photographer",
+    "artist",
+    "tattoo",
+    "petersburg",
+    "trip-taker"
+   ],
+   "events": [
+    "gothwave-jan",
+    "gothwave-may",
+    "gothwave-oct"
+   ]
+  },
+  {
+   "id": "43",
+   "number": 43,
+   "name": "Jigoku no Tensei",
+   "aliases": [],
+   "traits": [
+    "metalhead",
+    "postpunk",
+    "murino",
+    "insomniac",
+    "proud",
+    "after-midnight"
+   ],
+   "events": []
+  },
+  {
+   "id": "44",
+   "number": 44,
+   "name": "ataraxx",
+   "aliases": [],
+   "traits": [
+    "photographer",
+    "student",
+    "melancholic"
+   ],
+   "events": [
+    "berenika-mar",
+    "fishfabrika-jan"
+   ]
+  },
+  {
+   "id": "45",
+   "number": 45,
+   "name": "Клитор Бафомета",
+   "aliases": [
+    "Клитор"
+   ],
+   "traits": [
+    "punk",
+    "concertgoer",
+    "bookworm",
+    "working",
+    "romantic",
+    "melancholic"
+   ],
+   "events": []
+  },
+  {
+   "id": "46",
+   "number": 46,
+   "name": "Лорд Николас",
+   "aliases": [
+    "Николас"
+   ],
+   "traits": [
+    "goth",
+    "metalhead",
+    "occultist",
+    "cemetery-walker",
+    "artist",
+    "orthodox"
+   ],
+   "events": [
+    "smolensk-mar",
+    "cemetery-sep"
+   ]
+  },
+  {
+   "id": "47",
+   "number": 47,
+   "name": "Shi ro",
+   "aliases": [],
+   "traits": [
+    "vamp",
+    "moscow",
+    "chaotic",
+    "gothwave-attendee"
+   ],
+   "events": [
+    "gothwave-jan",
+    "gothwave-may",
+    "gothwave-oct"
+   ]
+  },
+  {
+   "id": "48",
+   "number": 48,
+   "name": "Астор",
+   "aliases": [],
+   "traits": [
+    "murino",
+    "ironic",
+    "romantic",
+    "chaotic",
+    "memer",
+    "psychology-aware"
+   ],
+   "events": []
+  },
+  {
+   "id": "49",
+   "number": 49,
+   "name": "Скинвокер",
+   "aliases": [],
+   "traits": [
+    "petersburg",
+    "coffee",
+    "plant-lover",
+    "queer"
+   ],
+   "events": []
+  },
+  {
+   "id": "50",
+   "number": 50,
+   "name": "Никита",
+   "aliases": [],
+   "traits": [
+    "goth",
+    "vamp",
+    "concertgoer",
+    "club-regular",
+    "tattoo",
+    "working"
+   ],
+   "events": [
+    "berenika-mar",
+    "nosferatu-feb",
+    "goth-undead"
+   ]
+  },
+  {
+   "id": "51",
+   "number": 51,
+   "name": "Andrey P.",
+   "aliases": [],
+   "traits": [
+    "goth",
+    "metalhead",
+    "concertgoer",
+    "club-regular",
+    "petersburg",
+    "drinker",
+    "newcomer"
+   ],
+   "events": []
+  },
+  {
+   "id": "52",
+   "number": 52,
+   "name": "the grave's lullaby",
+   "aliases": [],
+   "traits": [
+    "punk",
+    "witch",
+    "bookworm",
+    "working",
+    "supportive",
+    "psychology-aware"
+   ],
+   "events": []
+  },
+  {
+   "id": "53",
+   "number": 53,
+   "name": "Кира",
+   "aliases": [],
+   "traits": [
+    "emo",
+    "makeup",
+    "cat-owner",
+    "anxious",
+    "flirt",
+    "orthodox"
+   ],
+   "events": [
+    "berenika-mar",
+    "gothwave-jan",
+    "gothwave-may"
+   ]
+  },
+  {
+   "id": "54",
+   "number": 54,
+   "name": "Равенмор",
+   "aliases": [],
+   "traits": [
+    "occultist",
+    "cemetery-walker",
+    "concertgoer",
+    "bookworm",
+    "anxious",
+    "kind"
+   ],
+   "events": [
+    "gothwave-jan",
+    "gothwave-may",
+    "gothwave-oct"
+   ]
+  },
+  {
+   "id": "55",
+   "number": 55,
+   "name": "cyber D1sease",
+   "aliases": [],
+   "traits": [
+    "witch",
+    "cyber",
+    "concertgoer",
+    "fashion",
+    "student",
+    "pinner"
+   ],
+   "events": []
+  },
+  {
+   "id": "56",
+   "number": 56,
+   "name": "Алексей",
+   "aliases": [],
+   "traits": [
+    "rivethead",
+    "dice-club",
+    "student",
+    "cat-owner",
+    "kind",
+    "supportive"
+   ],
+   "events": []
+  },
+  {
+   "id": "57",
+   "number": 57,
+   "name": "vergil",
+   "aliases": [],
+   "traits": [
+    "murino",
+    "admin",
+    "lurker",
+    "queer"
+   ],
+   "events": []
+  },
+  {
+   "id": "58",
+   "number": 58,
+   "name": "Дарья Наливайко",
+   "aliases": [
+    "Дарья"
+   ],
+   "traits": [
+    "goth",
+    "rivethead",
+    "stage-player",
+    "playlist-maker",
+    "foodie",
+    "therapy-goer"
+   ],
+   "events": []
+  },
+  {
+   "id": "59",
+   "number": 59,
+   "name": "Кит кат",
+   "aliases": [],
+   "traits": [
+    "goth",
+    "punk",
+    "concertgoer",
+    "tattoo",
+    "student",
+    "political"
+   ],
+   "events": []
+  },
+  {
+   "id": "60",
+   "number": 60,
+   "name": "Вероника",
+   "aliases": [],
+   "traits": [
+    "trip-taker",
+    "melancholic",
+    "lurker"
+   ],
+   "events": []
+  }
+ ],
+ "traits": [
+  {
+   "id": "goth",
+   "label": "гот",
+   "text": "Слушает готику и ходит на гот-тусовки."
+  },
+  {
+   "id": "darkwave",
+   "label": "дарквейв",
+   "text": "Дарквейв, синти и мрачная электроника."
+  },
+  {
+   "id": "metalhead",
+   "label": "металлист",
+   "text": "Тяжёлая музыка и метал-гиги."
+  },
+  {
+   "id": "punk",
+   "label": "панк",
+   "text": "Панк и гаражные концерты."
+  },
+  {
+   "id": "rivethead",
+   "label": "индастриал",
+   "text": "Индастриал, EBM и кибер-эстетика."
+  },
+  {
+   "id": "vamp",
+   "label": "вампир",
+   "text": "Вампирская эстетика и «Дети Носферату»."
+  },
+  {
+   "id": "witch",
+   "label": "ведьма",
+   "text": "Таро, астрология и оккультные практики."
+  },
+  {
+   "id": "occultist",
+   "label": "оккультист",
+   "text": "Анкхи, ритуалы и кладбищенская мистика."
+  },
+  {
+   "id": "emo",
+   "label": "эмо",
+   "text": "Эмо-драма и чувствительность."
+  },
+  {
+   "id": "jrock",
+   "label": "j-rock",
+   "text": "Японский рок и аниме-сцена."
+  },
+  {
+   "id": "cyber",
+   "label": "кибергот",
+   "text": "Киберготы, неон и техно."
+  },
+  {
+   "id": "cemetery-walker",
+   "label": "кладбищенский",
+   "text": "Прогулки по кладбищам и сходки."
+  },
+  {
+   "id": "concertgoer",
+   "label": "концертник",
+   "text": "Регулярно ходит на концерты и гиги."
+  },
+  {
+   "id": "postpunk",
+   "label": "постпанк",
+   "text": "Постпанк и холодная волна."
+  },
+  {
+   "id": "stage-player",
+   "label": "музыкант",
+   "text": "Играет или выступает в группе."
+  },
+  {
+   "id": "decks",
+   "label": "диджей",
+   "text": "Ставит сеты и собирает плейлисты."
+  },
+  {
+   "id": "vinyl",
+   "label": "винильщик",
+   "text": "Коллекционирует пластинки."
+  },
+  {
+   "id": "playlist-maker",
+   "label": "плейлистмейкер",
+   "text": "Собирает музыку для всех."
+  },
+  {
+   "id": "club-regular",
+   "label": "клубный",
+   "text": "Знает клубы и бары города."
+  },
+  {
+   "id": "festival-goer",
+   "label": "фестивальщик",
+   "text": "Ездит на фестивали."
+  },
+  {
+   "id": "photographer",
+   "label": "фотограф",
+   "text": "Много снимает и выкладывает фото."
+  },
+  {
+   "id": "artist",
+   "label": "художник",
+   "text": "Рисует, скетчит и делает арт."
+  },
+  {
+   "id": "poet",
+   "label": "поэт",
+   "text": "Пишет стихи."
+  },
+  {
+   "id": "pc-gamer",
+   "label": "геймер",
+   "text": "Игры и вечера за компом."
+  },
+  {
+   "id": "anime-fan",
+   "label": "анимешник",
+   "text": "Аниме и манга."
+  },
+  {
+   "id": "film-buff",
+   "label": "киноман",
+   "text": "Фильмы и сериалы."
+  },
+  {
+   "id": "bookworm",
+   "label": "книжник",
+   "text": "Много читает."
+  },
+  {
+   "id": "dice-club",
+   "label": "настольщик",
+   "text": "Настолки и ролевые игры."
+  },
+  {
+   "id": "fashion",
+   "label": "модник",
+   "text": "Следит за образами и шмотом."
+  },
+  {
+   "id": "makeup",
+   "label": "визажист",
+   "text": "Макияж и красота."
+  },
+  {
+   "id": "tattoo",
+   "label": "татуированный",
+   "text": "Тату и пирсинг."
+  },
+  {
+   "id": "collector",
+   "label": "коллекционер",
+   "text": "Собирает банки, мерч и мелочи."
+  },
+  {
+   "id": "student",
+   "label": "студент",
+   "text": "Учёба, пары и сессия."
+  },
+  {
+   "id": "working",
+   "label": "работяга",
+   "text": "Работа и смены."
+  },
+  {
+   "id": "petersburg",
+   "label": "питерец",
+   "text": "Живёт в Петербурге."
+  },
+  {
+   "id": "moscow",
+   "label": "москвич",
+   "text": "Живёт или бывает в Москве."
+  },
+  {
+   "id": "murino",
+   "label": "муринский",
+   "text": "Живёт в Мурино."
+  },
+  {
+   "id": "cat-owner",
+   "label": "кошатник",
+   "text": "Кошки и коты."
+  },
+  {
+   "id": "coffee",
+   "label": "кофеман",
+   "text": "Кофе."
+  },
+  {
+   "id": "drinker",
+   "label": "выпивающий",
+   "text": "Пиво, вино и бары."
+  },
+  {
+   "id": "smoker",
+   "label": "курящий",
+   "text": "Сигареты и перекуры."
+  },
+  {
+   "id": "insomniac",
+   "label": "полуночник",
+   "text": "Не спит по ночам."
+  },
+  {
+   "id": "foodie",
+   "label": "гурман",
+   "text": "Еда и кафе."
+  },
+  {
+   "id": "trip-taker",
+   "label": "путешественник",
+   "text": "Поездки и билеты."
+  },
+  {
+   "id": "plant-lover",
+   "label": "растениевод",
+   "text": "Цветы и растения."
+  },
+  {
+   "id": "ironic",
+   "label": "ироничный",
+   "text": "Постоянная ирония."
+  },
+  {
+   "id": "sarcastic",
+   "label": "саркастичный",
+   "text": "Сарказм и подколы."
+  },
+  {
+   "id": "romantic",
+   "label": "романтик",
+   "text": "Любовь и романтика."
+  },
+  {
+   "id": "melancholic",
+   "label": "меланхолик",
+   "text": "Грусть и тоска."
+  },
+  {
+   "id": "anxious",
+   "label": "тревожный",
+   "text": "Тревога и страхи."
+  },
+  {
+   "id": "chaotic",
+   "label": "хаотичный",
+   "text": "Непредсказуемость и хаос."
+  },
+  {
+   "id": "kind",
+   "label": "добрый",
+   "text": "Отзывчивость и тепло."
+  },
+  {
+   "id": "blunt",
+   "label": "прямолинейный",
+   "text": "Говорит в лицо."
+  },
+  {
+   "id": "shy",
+   "label": "застенчивый",
+   "text": "Стесняется знакомиться."
+  },
+  {
+   "id": "edgy",
+   "label": "мрачный",
+   "text": "Тёмная эстетика и жесть."
+  },
+  {
+   "id": "supportive",
+   "label": "поддерживающий",
+   "text": "Утешает и советует."
+  },
+  {
+   "id": "flirt",
+   "label": "флиртующий",
+   "text": "Комплименты и флирт."
+  },
+  {
+   "id": "proud",
+   "label": "гордый",
+   "text": "Не любит прогибаться."
+  },
+  {
+   "id": "chronic-poster",
+   "label": "графоман",
+   "text": "Пишет чаще всех."
+  },
+  {
+   "id": "after-midnight",
+   "label": "ночной",
+   "text": "Активен после полуночи."
+  },
+  {
+   "id": "memer",
+   "label": "мемер",
+   "text": "Стикеры и мемы."
+  },
+  {
+   "id": "arguer",
+   "label": "спорщик",
+   "text": "Любит спорить."
+  },
+  {
+   "id": "confessor",
+   "label": "исповедник",
+   "text": "Длинные личные истории."
+  },
+  {
+   "id": "advice-giver",
+   "label": "советчик",
+   "text": "Раздаёт советы."
+  },
+  {
+   "id": "voice-chat",
+   "label": "голосовой",
+   "text": "Голосовые и созвоны."
+  },
+  {
+   "id": "admin",
+   "label": "админ",
+   "text": "Модерирует чат."
+  },
+  {
+   "id": "pinner",
+   "label": "закреплятор",
+   "text": "Закрепляет важное."
+  },
+  {
+   "id": "newcomer",
+   "label": "новичок",
+   "text": "Пришёл недавно."
+  },
+  {
+   "id": "lurker",
+   "label": "молчун",
+   "text": "Больше читает, чем пишет."
+  },
+  {
+   "id": "queer",
+   "label": "квир",
+   "text": "ЛГБТК+ темы."
+  },
+  {
+   "id": "feminist",
+   "label": "феминистка",
+   "text": "Феминизм и гендер."
+  },
+  {
+   "id": "orthodox",
+   "label": "верующий",
+   "text": "Православие и церковь."
+  },
+  {
+   "id": "political",
+   "label": "политичный",
+   "text": "Политика и новости."
+  },
+  {
+   "id": "therapy-goer",
+   "label": "терапийный",
+   "text": "Терапия и психология."
+  },
+  {
+   "id": "psychology-aware",
+   "label": "психолог",
+   "text": "Разбирается в психологии."
+  },
+  {
+   "id": "gothwave-attendee",
+   "label": "участник готвейва",
+   "text": "Бывал на Готвейве."
+  },
+  {
+   "id": "picnic",
+   "label": "пикникующий",
+   "text": "Лесные вайбы и вылазки."
+  },
+  {
+   "id": "goth-confessions",
+   "label": "исповеди",
+   "text": "Читает и обсуждает гот-исповеди."
+  }
+ ],
+ "traitRules": [
+  {
+   "from": "goth",
+   "to": "goth",
+   "score": 1,
+   "fromAlso": "cemetery-walker",
+   "reason": "одна и та же сцена"
+  },
+  {
+   "from": "darkwave",
+   "to": "goth",
+   "score": 1,
+   "reason": "дарквейв и готика рядом"
+  },
+  {
+   "from": "metalhead",
+   "to": "metalhead",
+   "score": 1,
+   "reason": "металлисты"
+  },
+  {
+   "from": "punk",
+   "to": "punk",
+   "score": 1,
+   "reason": "панки"
+  },
+  {
+   "from": "rivethead",
+   "to": "cyber",
+   "score": 1,
+   "reason": "кибер-индустриальная сцена"
+  },
+  {
+   "from": "vamp",
+   "to": "vamp",
+   "score": 1,
+   "reason": "вампирская эстетика"
+  },
+  {
+   "from": "witch",
+   "to": "witch",
+   "score": 1,
+   "reason": "обе в таро"
+  },
+  {
+   "from": "occultist",
+   "to": "occultist",
+   "score": 1,
+   "reason": "оккультные практики"
+  },
+  {
+   "from": "emo",
+   "to": "emo",
+   "score": 1,
+   "reason": "эмо-сцена"
+  },
+  {
+   "from": "jrock",
+   "to": "anime-fan",
+   "score": 1,
+   "reason": "j-rock и аниме"
+  },
+  {
+   "from": "cyber",
+   "to": "cyber",
+   "score": 1,
+   "reason": "киберготы"
+  },
+  {
+   "from": "cemetery-walker",
+   "to": "cemetery-walker",
+   "score": 1,
+   "reason": "вместе гуляют по кладбищам"
+  },
+  {
+   "from": "concertgoer",
+   "to": "concertgoer",
+   "score": 1,
+   "fromAlso": "gothwave-attendee",
+   "reason": "вместе на концертах"
+  },
+  {
+   "from": "postpunk",
+   "to": "darkwave",
+   "score": 1,
+   "reason": "постпанк и дарквейв"
+  },
+  {
+   "from": "stage-player",
+   "to": "concertgoer",
+   "score": 1,
+   "reason": "поддерживают живую музыку"
+  },
+  {
+   "from": "stage-player",
+   "to": "stage-player",
+   "score": 1,
+   "reason": "коллеги по сцене"
+  },
+  {
+   "from": "decks",
+   "to": "concertgoer",
+   "score": 1,
+   "reason": "диджей и публика"
+  },
+  {
+   "from": "vinyl",
+   "to": "postpunk",
+   "score": 1,
+   "reason": "винил и постпанк"
+  },
+  {
+   "from": "playlist-maker",
+   "to": "playlist-maker",
+   "score": 1,
+   "reason": "обмениваются плейлистами"
+  },
+  {
+   "from": "club-regular",
+   "to": "club-regular",
+   "score": 1,
+   "reason": "знают одни клубы"
+  },
+  {
+   "from": "festival-goer",
+   "to": "festival-goer",
+   "score": 1,
+   "reason": "вместе ездят на фесты"
+  },
+  {
+   "from": "photographer",
+   "to": "photographer",
+   "score": 1,
+   "fromAlso": "artist",
+   "reason": "фотографируют друг друга"
+  },
+  {
+   "from": "artist",
+   "to": "artist",
+   "score": 1,
+   "reason": "рисуют вместе"
+  },
+  {
+   "from": "pc-gamer",
+   "to": "pc-gamer",
+   "score": 1,
+   "reason": "играют вместе"
+  },
+  {
+   "from": "anime-fan",
+   "to": "anime-fan",
+   "score": 1,
+   "reason": "аниме-вечера"
+  },
+  {
+   "from": "film-buff",
+   "to": "film-buff",
+   "score": 1,
+   "reason": "киновечера"
+  },
+  {
+   "from": "bookworm",
+   "to": "bookworm",
+   "score": 1,
+   "reason": "книжный клуб"
+  },
+  {
+   "from": "dice-club",
+   "to": "dice-club",
+   "score": 1,
+   "reason": "настольные партии"
+  },
+  {
+   "from": "fashion",
+   "to": "fashion",
+   "score": 1,
+   "reason": "обсуждают образы"
+  },
+  {
+   "from": "makeup",
+   "to": "makeup",
+   "score": 1,
+   "reason": "макияж и косметика"
+  },
+  {
+   "from": "tattoo",
+   "to": "tattoo",
+   "score": 1,
+   "reason": "тату-культура"
+  },
+  {
+   "from": "student",
+   "to": "student",
+   "score": 1,
+   "fromAlso": "anxious",
+   "reason": "общая учёба"
+  },
+  {
+   "from": "working",
+   "to": "working",
+   "score": 1,
+   "fromAlso": "student",
+   "reason": "общая работа"
+  },
+  {
+   "from": "petersburg",
+   "to": "petersburg",
+   "score": 1,
+   "fromAlso": "concertgoer",
+   "reason": "свой город"
+  },
+  {
+   "from": "murino",
+   "to": "murino",
+   "score": 1,
+   "reason": "соседи по Мурино"
+  },
+  {
+   "from": "cat-owner",
+   "to": "cat-owner",
+   "score": 1,
+   "reason": "кошатники"
+  },
+  {
+   "from": "coffee",
+   "to": "coffee",
+   "score": 1,
+   "reason": "кофе вместе"
+  },
+  {
+   "from": "drinker",
+   "to": "drinker",
+   "score": 1,
+   "reason": "бары и выпивка"
+  },
+  {
+   "from": "smoker",
+   "to": "smoker",
+   "score": 1,
+   "reason": "перекуры"
+  },
+  {
+   "from": "insomniac",
+   "to": "insomniac",
+   "score": 1,
+   "reason": "ночные собеседники"
+  },
+  {
+   "from": "foodie",
+   "to": "foodie",
+   "score": 1,
+   "reason": "обсуждают еду"
+  },
+  {
+   "from": "trip-taker",
+   "to": "trip-taker",
+   "score": 1,
+   "reason": "совместные поездки"
+  },
+  {
+   "from": "ironic",
+   "to": "ironic",
+   "score": 1,
+   "reason": "общий юмор"
+  },
+  {
+   "from": "sarcastic",
+   "to": "sarcastic",
+   "score": 1,
+   "reason": "сарказм на двоих"
+  },
+  {
+   "from": "romantic",
+   "to": "romantic",
+   "score": 1,
+   "reason": "романтика"
+  },
+  {
+   "from": "melancholic",
+   "to": "melancholic",
+   "score": 1,
+   "reason": "понимают грусть"
+  },
+  {
+   "from": "anxious",
+   "to": "anxious",
+   "score": 1,
+   "reason": "делятся тревогами"
+  },
+  {
+   "from": "chaotic",
+   "to": "chaotic",
+   "score": 1,
+   "reason": "хаос на двоих"
+  },
+  {
+   "from": "kind",
+   "to": "kind",
+   "score": 1,
+   "fromAlso": "supportive",
+   "reason": "тепло"
+  },
+  {
+   "from": "shy",
+   "to": "shy",
+   "score": 1,
+   "reason": "оба стесняются"
+  },
+  {
+   "from": "edgy",
+   "to": "edgy",
+   "score": 1,
+   "reason": "тёмная эстетика"
+  },
+  {
+   "from": "supportive",
+   "to": "supportive",
+   "score": 1,
+   "reason": "поддерживают друг друга"
+  },
+  {
+   "from": "flirt",
+   "to": "flirt",
+   "score": 1,
+   "reason": "флиртуют"
+  },
+  {
+   "from": "proud",
+   "to": "proud",
+   "score": 1,
+   "reason": "уважают гордость"
+  },
+  {
+   "from": "chronic-poster",
+   "to": "chronic-poster",
+   "score": 1,
+   "reason": "завсегдатаи чата"
+  },
+  {
+   "from": "after-midnight",
+   "to": "after-midnight",
+   "score": 1,
+   "reason": "ночные переписки"
+  },
+  {
+   "from": "memer",
+   "to": "memer",
+   "score": 1,
+   "reason": "мемный язык"
+  },
+  {
+   "from": "arguer",
+   "to": "arguer",
+   "score": -1,
+   "reason": "вечно спорят"
+  },
+  {
+   "from": "confessor",
+   "to": "confessor",
+   "score": 1,
+   "reason": "делятся личным"
+  },
+  {
+   "from": "advice-giver",
+   "to": "advice-giver",
+   "score": 1,
+   "reason": "обмениваются советами"
+  },
+  {
+   "from": "voice-chat",
+   "to": "voice-chat",
+   "score": 1,
+   "reason": "созваниваются"
+  },
+  {
+   "from": "pinner",
+   "to": "pinner",
+   "score": 1,
+   "reason": "оба закрепляют важное"
+  },
+  {
+   "from": "newcomer",
+   "to": "newcomer",
+   "score": 1,
+   "reason": "новички держатся вместе"
+  },
+  {
+   "from": "lurker",
+   "to": "lurker",
+   "score": 1,
+   "reason": "тихое взаимопонимание"
+  },
+  {
+   "from": "queer",
+   "to": "queer",
+   "score": 1,
+   "reason": "квир-сообщество"
+  },
+  {
+   "from": "feminist",
+   "to": "feminist",
+   "score": 1,
+   "reason": "фем-оптика"
+  },
+  {
+   "from": "orthodox",
+   "to": "orthodox",
+   "score": 1,
+   "reason": "вера"
+  },
+  {
+   "from": "political",
+   "to": "political",
+   "score": 1,
+   "reason": "политика"
+  },
+  {
+   "from": "therapy-goer",
+   "to": "psychology-aware",
+   "score": 1,
+   "reason": "язык терапии"
+  },
+  {
+   "from": "gothwave-attendee",
+   "to": "gothwave-attendee",
+   "score": 1,
+   "reason": "пересекались на Готвейве"
+  },
+  {
+   "from": "picnic",
+   "to": "picnic",
+   "score": 1,
+   "reason": "лесные вылазки"
+  },
+  {
+   "from": "goth-confessions",
+   "to": "goth-confessions",
+   "score": 1,
+   "reason": "обе читают исповеди"
+  },
+  {
+   "from": "blunt",
+   "to": "anxious",
+   "score": -1,
+   "reason": "прямота ранит"
+  },
+  {
+   "from": "edgy",
+   "to": "shy",
+   "score": -1,
+   "reason": "мрачность пугает"
+  },
+  {
+   "from": "orthodox",
+   "to": "queer",
+   "score": -1,
+   "reason": "взгляды не сходятся"
+  },
+  {
+   "from": "political",
+   "to": "orthodox",
+   "score": -1,
+   "reason": "политика против веры"
+  },
+  {
+   "from": "proud",
+   "to": "blunt",
+   "score": -1,
+   "reason": "два характера"
+  }
+ ],
+ "events": [
+  {
+   "id": "gothwave-jan",
+   "label": "Готвейв 31.01",
+   "text": "Первый большой зимний Готвейв: чат собирался, считал билеты и договаривался о встрече."
+  },
+  {
+   "id": "fishfabrika-jan",
+   "label": "Фишфабрика 30.01",
+   "text": "Концерт в Фишфабрике на Лиговском: детвейл и знакомые группы, билеты на входе."
+  },
+  {
+   "id": "forest-vibe-feb",
+   "label": "Лесной вайб 13.02",
+   "text": "Пятничная вылазка в лес: опрос в чате, кто хочет и может выбраться."
+  },
+  {
+   "id": "nosferatu-feb",
+   "label": "Дети Носферату 15.02",
+   "text": "Гиг «Дети Носферату», на который собиралась половина чата."
+  },
+  {
+   "id": "berenika-mar",
+   "label": "Береника 15.03",
+   "text": "Клубный вечер «Береника»: обсуждали, кто идёт и во что одеваться."
+  },
+  {
+   "id": "smolensk-mar",
+   "label": "Смоленское кладбище 21.03",
+   "text": "Субботняя прогулка по Смоленскому православному кладбищу."
+  },
+  {
+   "id": "april-meet",
+   "label": "Сходка 19.04",
+   "text": "Весенняя сходка чата: сборы, планы на выходные и фотографии."
+  },
+  {
+   "id": "gothwave-may",
+   "label": "Готвейв 16.05",
+   "text": "Майский Готвейв: снова делились планами, билетами и впечатлениями."
+  },
+  {
+   "id": "grim-machine-jun",
+   "label": "Grim Machine 13.06",
+   "text": "Июньский гиг Grim Machine, о котором спрашивали в чате."
+  },
+  {
+   "id": "cemetery-sep",
+   "label": "Сходка на кладбище 26.09",
+   "text": "Осенняя кладбищенская сходка, назначенная на конец сентября."
+  },
+  {
+   "id": "gothwave-oct",
+   "label": "GOTHWAVE 24.10",
+   "text": "Октябрьский GOTHWAVE: обсуждали билеты, состав и компанию."
+  },
+  {
+   "id": "halloween",
+   "label": "Хэллоуин",
+   "text": "Хэллоуинские образы, тыквы и тематические вечеринки."
+  },
+  {
+   "id": "new-year",
+   "label": "Новый год",
+   "text": "Новогодние планы, подарки и итоги года."
+  },
+  {
+   "id": "valentines",
+   "label": "14 февраля",
+   "text": "День всех влюблённых: валентинки, пары и шутки."
+  },
+  {
+   "id": "march8",
+   "label": "8 марта",
+   "text": "Поздравления и обсуждение 8 марта."
+  },
+  {
+   "id": "jrock-party",
+   "label": "j-rock пати",
+   "text": "Тематическая j-rock вечеринка, на которую звали чат."
+  },
+  {
+   "id": "goth-undead",
+   "label": "Гот андед пати",
+   "text": "Гот-андед-пати: вспоминали прошлые и ждали новые."
+  },
+  {
+   "id": "metal-gig",
+   "label": "Метал-гиг",
+   "text": "Металлический концерт как альтернатива готвейву."
+  }
+ ],
+ "eventRules": [
+  {
+   "from": "gothwave-jan",
+   "to": "gothwave-jan",
+   "score": 1,
+   "reason": "пересекались на январском Готвейве"
+  },
+  {
+   "from": "cemetery-sep",
+   "to": "cemetery-sep",
+   "score": 1,
+   "reason": "были на осенней сходке на кладбище"
+  }
+ ],
+ "pairs": [
+  {
+   "from": "2",
+   "to": "1",
+   "score": 5,
+   "reason": "перекидываются мемами"
+  },
+  {
+   "from": "3",
+   "to": "1",
+   "score": 5,
+   "reason": "перекидываются мемами"
+  },
+  {
+   "from": "6",
+   "to": "4",
+   "score": 5,
+   "reason": "постоянно обмениваются нежностями"
+  },
+  {
+   "from": "1",
+   "to": "2",
+   "score": 5,
+   "reason": "обсуждают музыку и группы"
+  },
+  {
+   "from": "5",
+   "to": "1",
+   "score": 4,
+   "reason": "вместе выбираются на гиги и готвейвы"
+  },
+  {
+   "from": "1",
+   "to": "3",
+   "score": 4,
+   "reason": "пересекаются в городе"
+  },
+  {
+   "from": "6",
+   "to": "7",
+   "score": 4,
+   "reason": "обсуждают отношения"
+  },
+  {
+   "from": "1",
+   "to": "17",
+   "score": 4,
+   "reason": "оба в гот-сцене"
+  },
+  {
+   "from": "12",
+   "to": "1",
+   "score": 4,
+   "reason": "делятся рабочими историями"
+  },
+  {
+   "from": "7",
+   "to": "2",
+   "score": 4,
+   "reason": "постоянно обмениваются нежностями"
+  },
+  {
+   "from": "6",
+   "to": "5",
+   "score": 4,
+   "reason": "отвечают друг другу чаще всех"
+  },
+  {
+   "from": "1",
+   "to": "12",
+   "score": 4,
+   "reason": "пересекаются в городе"
+  },
+  {
+   "from": "24",
+   "to": "1",
+   "score": 4,
+   "reason": "сюсюкаются над котами"
+  },
+  {
+   "from": "17",
+   "to": "1",
+   "score": 4,
+   "reason": "обсуждают кино"
+  },
+  {
+   "from": "7",
+   "to": "6",
+   "score": 3,
+   "reason": "говорят о барах и выпивке"
+  },
+  {
+   "from": "9",
+   "to": "6",
+   "score": 3,
+   "reason": "постоянно обмениваются нежностями"
+  },
+  {
+   "from": "2",
+   "to": "7",
+   "score": 3,
+   "reason": "обсуждают музыку и группы"
+  },
+  {
+   "from": "6",
+   "to": "11",
+   "score": 3,
+   "reason": "обсуждают музыку и группы"
+  },
+  {
+   "from": "5",
+   "to": "2",
+   "score": 3,
+   "reason": "отвечают друг другу чаще всех"
+  },
+  {
+   "from": "3",
+   "to": "4",
+   "score": 3,
+   "reason": "вместе выбираются на гиги и готвейвы"
+  },
+  {
+   "from": "6",
+   "to": "2",
+   "score": 3,
+   "reason": "играют и обсуждают игры"
+  },
+  {
+   "from": "5",
+   "to": "6",
+   "score": 3,
+   "reason": "пересекаются в городе"
+  },
+  {
+   "from": "6",
+   "to": "3",
+   "score": 3,
+   "reason": "обсуждают кино"
+  },
+  {
+   "from": "7",
+   "to": "14",
+   "score": 3,
+   "reason": "сюсюкаются над котами"
+  },
+  {
+   "from": "2",
+   "to": "5",
+   "score": 3,
+   "reason": "обсуждают отношения"
+  },
+  {
+   "from": "2",
+   "to": "3",
+   "score": 3,
+   "reason": "обсуждают отношения"
+  },
+  {
+   "from": "2",
+   "to": "4",
+   "score": 3,
+   "reason": "перекидываются мемами"
+  },
+  {
+   "from": "16",
+   "to": "1",
+   "score": 3,
+   "reason": "делятся рабочими историями"
+  },
+  {
+   "from": "13",
+   "to": "1",
+   "score": 3,
+   "reason": "обсуждают кино"
+  },
+  {
+   "from": "9",
+   "to": "1",
+   "score": 3,
+   "reason": "постоянно обмениваются нежностями"
+  },
+  {
+   "from": "1",
+   "to": "18",
+   "score": 3,
+   "reason": "пересекаются в городе"
+  },
+  {
+   "from": "4",
+   "to": "3",
+   "score": 3,
+   "reason": "постоянные собеседники"
+  },
+  {
+   "from": "1",
+   "to": "10",
+   "score": 3,
+   "reason": "обсуждают музыку и группы"
+  },
+  {
+   "from": "2",
+   "to": "17",
+   "score": 3,
+   "reason": "перекидываются мемами"
+  },
+  {
+   "from": "2",
+   "to": "8",
+   "score": 3,
+   "reason": "перекидываются мемами"
+  },
+  {
+   "from": "4",
+   "to": "6",
+   "score": 3,
+   "reason": "постоянно обмениваются нежностями"
+  },
+  {
+   "from": "24",
+   "to": "3",
+   "score": 3,
+   "reason": "обсуждают кино"
+  },
+  {
+   "from": "5",
+   "to": "3",
+   "score": 3,
+   "reason": "обсуждают музыку и группы"
+  },
+  {
+   "from": "5",
+   "to": "11",
+   "score": 3,
+   "reason": "вместе выбираются на гиги и готвейвы"
+  },
+  {
+   "from": "3",
+   "to": "2",
+   "score": 3,
+   "reason": "жалуются друг другу на учёбу"
+  },
+  {
+   "from": "2",
+   "to": "11",
+   "score": 3,
+   "reason": "обмениваются фотографиями"
+  },
+  {
+   "from": "2",
+   "to": "10",
+   "score": 3,
+   "reason": "перекидываются мемами"
+  },
+  {
+   "from": "4",
+   "to": "2",
+   "score": 3,
+   "reason": "постоянные собеседники"
+  },
+  {
+   "from": "1",
+   "to": "5",
+   "score": 3,
+   "reason": "делятся рабочими историями"
+  },
+  {
+   "from": "6",
+   "to": "21",
+   "score": 3,
+   "reason": "постоянные собеседники"
+  },
+  {
+   "from": "1",
+   "to": "16",
+   "score": 2,
+   "reason": "постоянные собеседники"
+  },
+  {
+   "from": "13",
+   "to": "2",
+   "score": 2,
+   "reason": "постоянные собеседники"
+  },
+  {
+   "from": "10",
+   "to": "1",
+   "score": 2,
+   "reason": "играют и обсуждают игры"
+  },
+  {
+   "from": "2",
+   "to": "14",
+   "score": 2,
+   "reason": "перекидываются мемами"
+  },
+  {
+   "from": "13",
+   "to": "4",
+   "score": 2,
+   "reason": "делятся рабочими историями"
+  },
+  {
+   "from": "5",
+   "to": "9",
+   "score": 2,
+   "reason": "постоянные собеседники"
+  },
+  {
+   "from": "8",
+   "to": "2",
+   "score": 2,
+   "reason": "перекидываются мемами"
+  },
+  {
+   "from": "6",
+   "to": "19",
+   "score": 2,
+   "reason": "вместе были на Готвейве"
+  },
+  {
+   "from": "6",
+   "to": "10",
+   "score": 2,
+   "reason": "вместе выбираются на гиги и готвейвы"
+  },
+  {
+   "from": "26",
+   "to": "5",
+   "score": 2,
+   "reason": "говорят о барах и выпивке"
+  },
+  {
+   "from": "5",
+   "to": "17",
+   "score": 2,
+   "reason": "постоянные собеседники"
+  },
+  {
+   "from": "6",
+   "to": "9",
+   "score": 2,
+   "reason": "постоянные собеседники"
+  },
+  {
+   "from": "5",
+   "to": "7",
+   "score": 2,
+   "reason": "вместе выбираются на гиги и готвейвы"
+  },
+  {
+   "from": "7",
+   "to": "19",
+   "score": 2,
+   "reason": "вместе были на Готвейве"
+  },
+  {
+   "from": "3",
+   "to": "5",
+   "score": 2,
+   "reason": "постоянные собеседники"
+  },
+  {
+   "from": "17",
+   "to": "2",
+   "score": 2,
+   "reason": "играют в настолки"
+  },
+  {
+   "from": "8",
+   "to": "18",
+   "score": 2,
+   "reason": "обсуждают кино"
+  },
+  {
+   "from": "3",
+   "to": "11",
+   "score": 2,
+   "reason": "играют и обсуждают игры"
+  },
+  {
+   "from": "7",
+   "to": "9",
+   "score": 2,
+   "reason": "постоянные собеседники"
+  },
+  {
+   "from": "6",
+   "to": "8",
+   "score": 2,
+   "reason": "делятся рабочими историями"
+  },
+  {
+   "from": "18",
+   "to": "8",
+   "score": 2,
+   "reason": "говорят о барах и выпивке"
+  },
+  {
+   "from": "9",
+   "to": "5",
+   "score": 2,
+   "reason": "обмениваются фотографиями"
+  },
+  {
+   "from": "13",
+   "to": "3",
+   "score": 2,
+   "reason": "делятся рабочими историями"
+  },
+  {
+   "from": "6",
+   "to": "12",
+   "score": 2,
+   "reason": "обсуждают отношения"
+  },
+  {
+   "from": "6",
+   "to": "13",
+   "score": 2,
+   "reason": "постоянные собеседники"
+  },
+  {
+   "from": "19",
+   "to": "7",
+   "score": 2,
+   "reason": "вместе были на Готвейве"
+  },
+  {
+   "from": "2",
+   "to": "12",
+   "score": 2,
+   "reason": "делятся рабочими историями"
+  },
+  {
+   "from": "9",
+   "to": "21",
+   "score": 2,
+   "reason": "фотографируют друг друга"
+  },
+  {
+   "from": "7",
+   "to": "5",
+   "score": 2,
+   "reason": "вместе выбираются на гиги и готвейвы"
+  },
+  {
+   "from": "16",
+   "to": "4",
+   "score": 2,
+   "reason": "постоянные собеседники"
+  },
+  {
+   "from": "2",
+   "to": "20",
+   "score": 2,
+   "reason": "перекидываются мемами"
+  },
+  {
+   "from": "9",
+   "to": "7",
+   "score": 2,
+   "reason": "обсуждают музыку и группы"
+  },
+  {
+   "from": "7",
+   "to": "3",
+   "score": 2,
+   "reason": "обсуждают музыку и группы"
+  },
+  {
+   "from": "6",
+   "to": "15",
+   "score": 2,
+   "reason": "постоянные собеседники"
+  },
+  {
+   "from": "6",
+   "to": "17",
+   "score": 2,
+   "reason": "постоянные собеседники"
+  },
+  {
+   "from": "24",
+   "to": "6",
+   "score": 2,
+   "reason": "обсуждают музыку и группы"
+  },
+  {
+   "from": "9",
+   "to": "24",
+   "score": 2,
+   "reason": "постоянно обмениваются нежностями"
+  },
+  {
+   "from": "15",
+   "to": "1",
+   "score": 2,
+   "reason": "играют и обсуждают игры"
+  },
+  {
+   "from": "6",
+   "to": "24",
+   "score": 2,
+   "reason": "постоянные собеседники"
+  },
+  {
+   "from": "5",
+   "to": "23",
+   "score": 2,
+   "reason": "обсуждают кино"
+  },
+  {
+   "from": "19",
+   "to": "11",
+   "score": 2,
+   "reason": "говорят о барах и выпивке"
+  },
+  {
+   "from": "3",
+   "to": "19",
+   "score": 2,
+   "reason": "жалуются друг другу на учёбу"
+  },
+  {
+   "from": "15",
+   "to": "4",
+   "score": 2,
+   "reason": "обсуждают музыку и группы"
+  },
+  {
+   "from": "6",
+   "to": "18",
+   "score": 2,
+   "reason": "пересекаются в городе"
+  },
+  {
+   "from": "9",
+   "to": "8",
+   "score": 2,
+   "reason": "обмениваются фотографиями"
+  },
+  {
+   "from": "1",
+   "to": "13",
+   "score": 2,
+   "reason": "обсуждают аниме"
+  },
+  {
+   "from": "7",
+   "to": "8",
+   "score": 2,
+   "reason": "постоянные собеседники"
+  },
+  {
+   "from": "1",
+   "to": "11",
+   "score": 2,
+   "reason": "постоянные собеседники"
+  },
+  {
+   "from": "5",
+   "to": "14",
+   "score": 2,
+   "reason": "вместе выбираются на гиги и готвейвы"
+  },
+  {
+   "from": "47",
+   "to": "1",
+   "score": 2,
+   "reason": "ходят на кладбищенские сходки"
+  },
+  {
+   "from": "11",
+   "to": "1",
+   "score": 2,
+   "reason": "постоянные собеседники"
+  },
+  {
+   "from": "19",
+   "to": "6",
+   "score": 2,
+   "reason": "вместе выбираются на гиги и готвейвы"
+  },
+  {
+   "from": "2",
+   "to": "6",
+   "score": 2,
+   "reason": "играют и обсуждают игры"
+  },
+  {
+   "from": "4",
+   "to": "16",
+   "score": 2,
+   "reason": "постоянные собеседники"
+  },
+  {
+   "from": "5",
+   "to": "19",
+   "score": 2,
+   "reason": "ходят на кладбищенские сходки"
+  },
+  {
+   "from": "11",
+   "to": "6",
+   "score": 2,
+   "reason": "постоянные собеседники"
+  },
+  {
+   "from": "1",
+   "to": "24",
+   "score": 2,
+   "reason": "вместе выбираются на гиги и готвейвы"
+  },
+  {
+   "from": "9",
+   "to": "4",
+   "score": 2,
+   "reason": "обсуждают музыку и группы"
+  },
+  {
+   "from": "3",
+   "to": "7",
+   "score": 2,
+   "reason": "перекидываются репликами"
+  },
+  {
+   "from": "5",
+   "to": "26",
+   "score": 2,
+   "reason": "перекидываются мемами"
+  },
+  {
+   "from": "9",
+   "to": "2",
+   "score": 2,
+   "reason": "перекидываются репликами"
+  },
+  {
+   "from": "3",
+   "to": "6",
+   "score": 2,
+   "reason": "перекидываются репликами"
+  },
+  {
+   "from": "7",
+   "to": "21",
+   "score": 2,
+   "reason": "постоянно обмениваются нежностями"
+  },
+  {
+   "from": "9",
+   "to": "13",
+   "score": 2,
+   "reason": "жалуются друг другу на учёбу"
+  },
+  {
+   "from": "6",
+   "to": "16",
+   "score": 2,
+   "reason": "постоянные собеседники"
+  },
+  {
+   "from": "13",
+   "to": "10",
+   "score": 1,
+   "reason": "обсуждают кино"
+  },
+  {
+   "from": "47",
+   "to": "5",
+   "score": 1,
+   "reason": "обсуждают отношения"
+  },
+  {
+   "from": "1",
+   "to": "15",
+   "score": 1,
+   "reason": "делятся рабочими историями"
+  },
+  {
+   "from": "14",
+   "to": "7",
+   "score": 1,
+   "reason": "постоянно обмениваются нежностями"
+  },
+  {
+   "from": "19",
+   "to": "3",
+   "score": 1,
+   "reason": "делятся рабочими историями"
+  },
+  {
+   "from": "11",
+   "to": "10",
+   "score": 1,
+   "reason": "делятся рабочими историями"
+  },
+  {
+   "from": "11",
+   "to": "2",
+   "score": 1,
+   "reason": "пересекаются в городе"
+  },
+  {
+   "from": "2",
+   "to": "19",
+   "score": 1,
+   "reason": "перекидываются репликами"
+  },
+  {
+   "from": "9",
+   "to": "10",
+   "score": 1,
+   "reason": "делятся тревогами и терапией"
+  },
+  {
+   "from": "6",
+   "to": "14",
+   "score": 1,
+   "reason": "обсуждают отношения"
+  },
+  {
+   "from": "3",
+   "to": "17",
+   "score": 1,
+   "reason": "говорят о барах и выпивке"
+  },
+  {
+   "from": "1",
+   "to": "9",
+   "score": 1,
+   "reason": "делятся рабочими историями"
+  },
+  {
+   "from": "3",
+   "to": "24",
+   "score": 1,
+   "reason": "сюсюкаются над котами"
+  },
+  {
+   "from": "5",
+   "to": "8",
+   "score": 1,
+   "reason": "вместе выбираются на гиги и готвейвы"
+  },
+  {
+   "from": "8",
+   "to": "7",
+   "score": 1,
+   "reason": "перекидываются мемами"
+  },
+  {
+   "from": "1",
+   "to": "14",
+   "score": 1,
+   "reason": "обмениваются фотографиями"
+  },
+  {
+   "from": "8",
+   "to": "14",
+   "score": 1,
+   "reason": "обмениваются фотографиями"
+  },
+  {
+   "from": "12",
+   "to": "4",
+   "score": 1,
+   "reason": "играют и обсуждают игры"
+  },
+  {
+   "from": "14",
+   "to": "2",
+   "score": 1,
+   "reason": "делятся рабочими историями"
+  },
+  {
+   "from": "11",
+   "to": "5",
+   "score": 1,
+   "reason": "перекидываются репликами"
+  },
+  {
+   "from": "34",
+   "to": "1",
+   "score": 1,
+   "reason": "вместе выбираются на гиги и готвейвы"
+  },
+  {
+   "from": "24",
+   "to": "9",
+   "score": 1,
+   "reason": "пересекаются в городе"
+  },
+  {
+   "from": "8",
+   "to": "9",
+   "score": 1,
+   "reason": "делятся рабочими историями"
+  },
+  {
+   "from": "18",
+   "to": "6",
+   "score": 1,
+   "reason": "делятся рабочими историями"
+  },
+  {
+   "from": "8",
+   "to": "5",
+   "score": 1,
+   "reason": "перекидываются мемами"
+  },
+  {
+   "from": "3",
+   "to": "13",
+   "score": 1,
+   "reason": "обсуждают отношения"
+  },
+  {
+   "from": "5",
+   "to": "47",
+   "score": 1,
+   "reason": "делятся тревогами и терапией"
+  },
+  {
+   "from": "3",
+   "to": "12",
+   "score": 1,
+   "reason": "вместе выбираются на гиги и готвейвы"
+  },
+  {
+   "from": "13",
+   "to": "6",
+   "score": 1,
+   "reason": "постоянно обмениваются нежностями"
+  },
+  {
+   "from": "4",
+   "to": "15",
+   "score": 1,
+   "reason": "играют и обсуждают игры"
+  },
+  {
+   "from": "9",
+   "to": "11",
+   "score": 1,
+   "reason": "перекидываются репликами"
+  },
+  {
+   "from": "27",
+   "to": "5",
+   "score": 1,
+   "reason": "обсуждают кино"
+  },
+  {
+   "from": "19",
+   "to": "5",
+   "score": 1,
+   "reason": "обсуждают кино"
+  },
+  {
+   "from": "9",
+   "to": "18",
+   "score": 1,
+   "reason": "разбирают образы"
+  },
+  {
+   "from": "10",
+   "to": "2",
+   "score": 1,
+   "reason": "перекидываются репликами"
+  },
+  {
+   "from": "31",
+   "to": "2",
+   "score": 1,
+   "reason": "перекидываются репликами"
+  },
+  {
+   "from": "4",
+   "to": "13",
+   "score": 1,
+   "reason": "делятся рабочими историями"
+  },
+  {
+   "from": "4",
+   "to": "12",
+   "score": 1,
+   "reason": "перекидываются репликами"
+  },
+  {
+   "from": "20",
+   "to": "2",
+   "score": 1,
+   "reason": "перекидываются репликами"
+  },
+  {
+   "from": "18",
+   "to": "9",
+   "score": 1,
+   "reason": "обсуждают еду"
+  },
+  {
+   "from": "5",
+   "to": "28",
+   "score": 1,
+   "reason": "вместе выбираются на гиги и готвейвы"
+  },
+  {
+   "from": "2",
+   "to": "16",
+   "score": 1,
+   "reason": "перекидываются мемами"
+  },
+  {
+   "from": "18",
+   "to": "14",
+   "score": 1,
+   "reason": "оба в гот-сцене"
+  },
+  {
+   "from": "14",
+   "to": "1",
+   "score": 1,
+   "reason": "обсуждают кино"
+  },
+  {
+   "from": "19",
+   "to": "15",
+   "score": 1,
+   "reason": "обсуждают кино"
+  },
+  {
+   "from": "4",
+   "to": "8",
+   "score": 1,
+   "reason": "делятся рабочими историями"
+  },
+  {
+   "from": "12",
+   "to": "2",
+   "score": 1,
+   "reason": "перекидываются мемами"
+  },
+  {
+   "from": "1",
+   "to": "21",
+   "score": 1,
+   "reason": "оба в гот-сцене"
+  },
+  {
+   "from": "11",
+   "to": "3",
+   "score": 1,
+   "reason": "обсуждают музыку и группы"
+  },
+  {
+   "from": "8",
+   "to": "10",
+   "score": 1,
+   "reason": "перекидываются мемами"
+  },
+  {
+   "from": "19",
+   "to": "2",
+   "score": 1,
+   "reason": "делятся рабочими историями"
+  },
+  {
+   "from": "9",
+   "to": "12",
+   "score": 1,
+   "reason": "перекидываются репликами"
+  },
+  {
+   "from": "57",
+   "to": "5",
+   "score": -5,
+   "reason": "грубые выпады в её адрес"
+  },
+  {
+   "from": "5",
+   "to": "57",
+   "score": -4,
+   "reason": "отвечает на хамство"
+  },
+  {
+   "from": "45",
+   "to": "1",
+   "score": -4,
+   "reason": "резко обрывает её"
+  },
+  {
+   "from": "1",
+   "to": "45",
+   "score": -3,
+   "reason": "отвечает взаимностью"
+  },
+  {
+   "from": "2",
+   "to": "13",
+   "score": -2,
+   "reason": "задевает в перепалке"
+  },
+  {
+   "from": "5",
+   "to": "59",
+   "score": -3,
+   "reason": "ссора из-за Алика"
+  },
+  {
+   "from": "59",
+   "to": "5",
+   "score": -3,
+   "reason": "отвечает на нападки"
+  },
+  {
+   "from": "1",
+   "to": "4",
+   "score": -2,
+   "reason": "постоянно подкалывает"
+  },
+  {
+   "from": "4",
+   "to": "1",
+   "score": -1,
+   "reason": "огрызается в ответ"
+  },
+  {
+   "from": "18",
+   "to": "1",
+   "score": -1,
+   "reason": "спорит с ней"
+  },
+  {
+   "from": "7",
+   "to": "1",
+   "score": -1,
+   "reason": "не сходится во взглядах"
+  },
+  {
+   "from": "5",
+   "to": "27",
+   "score": -2,
+   "reason": "резко отвечает"
+  },
+  {
+   "from": "14",
+   "to": "5",
+   "score": -1,
+   "reason": "задевает колкостью"
+  },
+  {
+   "from": "37",
+   "to": "3",
+   "score": -1,
+   "reason": "перепалка на грани шутки"
+  }
+ ],
+ "bondPerks": [
+  {
+   "id": "inseparable",
+   "label": "неразлучные",
+   "score": 3,
+   "text": "Почти всегда появляются в чате вместе."
+  },
+  {
+   "id": "close",
+   "label": "близкие",
+   "score": 2,
+   "text": "Тёплое общение и постоянные личные разговоры."
+  },
+  {
+   "id": "ex-bad",
+   "label": "бывшие",
+   "score": -3,
+   "text": "Расстались и больше не общаются по-доброму."
+  }
+ ],
+ "bonds": [
+  {
+   "a": "7",
+   "b": "6",
+   "perkId": "inseparable"
+  },
+  {
+   "a": "7",
+   "b": "14",
+   "perkId": "inseparable"
+  },
+  {
+   "a": "7",
+   "b": "2",
+   "perkId": "close"
+  },
+  {
+   "a": "3",
+   "b": "1",
+   "perkId": "close"
+  },
+  {
+   "a": "7",
+   "b": "19",
+   "perkId": "close"
+  },
+  {
+   "a": "8",
+   "b": "2",
+   "perkId": "close"
+  },
+  {
+   "a": "1",
+   "b": "9",
+   "perkId": "close"
+  }
+ ],
+ "notes": [
+  {
+   "a": "7",
+   "b": "6",
+   "from": "7",
+   "to": "6",
+   "text": "постоянно ищет его в чате",
+   "score": 1
+  },
+  {
+   "a": "2",
+   "b": "7",
+   "from": "2",
+   "to": "7",
+   "text": "делится личным без фильтра",
+   "score": 1
+  },
+  {
+   "a": "5",
+   "b": "57",
+   "from": "5",
+   "to": "57",
+   "text": "отвечает на хамство тем же",
+   "score": -1
+  },
+  {
+   "a": "1",
+   "b": "4",
+   "from": "1",
+   "to": "4",
+   "text": "задевает его в шутку",
+   "score": -1
+  }
+ ]
+}
